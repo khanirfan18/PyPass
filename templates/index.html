@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pypass</title>
+</head>
+<body>
+   <h1>Build Better Passcodes..</h1>
+   <form action='/analyze' method="post"> {% csrf_token %}
+    <input name="pass_text" type="text" placeholder="Enter your passcode...">   
+    
+    <input type='checkbox' name='strength-check'>Check Strength
+    <input type='checkbox' name='random-gen'>Generate New
+
+    <button type="submit">Action</button>
+   </form>
+</body>
+</html>   
