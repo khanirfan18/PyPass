@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,9 +12,27 @@
     <input name="pass_text" type="text" placeholder="Enter your passcode...">   
     
     <input type='checkbox' name='strength-check'>Check Strength
-    <input type='checkbox' name='random-gen'>Generate New
+    <input type="checkbox" id="random-gen" name="random-gen">
+    <label for="random-gen">Generate New</label>
 
+    <div id="length-container" style="display: none;">
+        <label for="length">
+            Password Length:
+            <span id="lengthValue">12</span>
+        </label>
+
+        <input
+            type="range"
+            id="length"
+            name="length"
+            min="8"
+            max="32"
+            value="12"
+        >
+    </div>
+    <br>
     <button type="submit">Action</button>
    </form>
+<script src="{% static 'js/script.js' %}"></script>
 </body>
 </html>   
